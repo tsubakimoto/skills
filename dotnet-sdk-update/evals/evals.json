@@ -1,0 +1,29 @@
+{
+  "skill_name": "dotnet-sdk-update",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Windows でインストール済みの .NET SDK をすべて最新状態にして。まず変更されるものを確認したい。",
+      "expected_output": "PowerShell 7 の前提を確認し、まず --dry-run で winget source update、dotnet --list-sdks、対応する winget upgrade の順序と対象パッケージを表示する。ドライランではパッケージを変更しない。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "10.0.204 と 10.0.404、11.0 Preview、11.0 stable が入っている PC の SDK を winget で更新して。",
+      "expected_output": "winget source update を最初に実行し、Microsoft.DotNet.SDK.10 と Microsoft.DotNet.SDK.Preview と Microsoft.DotNet.SDK.11 をそれぞれ一度だけ winget upgrade で更新する。重複する 10.0 パッチを重複更新しない。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "dotnet --list-sdks で見つかった .NET SDK を実際に更新して。",
+      "expected_output": "通常実行スクリプトを使い、winget source update に続いて dotnet --list-sdks を実行し、対応する各パッケージに winget upgrade --id --exact を実行する。",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "winget source update が失敗した場合も、取得済み情報だけで SDK 更新を続行していい？",
+      "expected_output": "続行しない。ソース更新失敗を明示し、dotnet --list-sdks や winget upgrade を実行せず、非ゼロの終了コードで停止する。",
+      "files": []
+    }
+  ]
+}

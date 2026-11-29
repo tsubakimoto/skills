@@ -36,6 +36,11 @@
       "description": "Summarize the Microsoft Developer Blogs."
     },
     {
+      "name": "dotnet-sdk-update",
+      "source": "./dotnet-sdk-update",
+      "description": "Update installed .NET SDKs on Windows with Winget."
+    },
+    {
       "name": "git-worktree",
       "source": "./git-worktree",
       "description": "Manage Git worktrees."

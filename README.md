@@ -41,6 +41,7 @@
 | [csharp-file-based-apps](./csharp-file-based-apps/) | C# file-based apps guidance based on [.NET file-based apps](https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps). |
 | [dependabot-auto-merge](./dependabot-auto-merge/) | Configure Dependabot auto-merge for a GitHub repository. |
 | [devblog-updates](./devblog-updates/) | Summarize the [Microsoft Developer Blogs](https://devblogs.microsoft.com/landing). |
+| [dotnet-sdk-update](./dotnet-sdk-update/) | Update installed .NET SDKs on Windows with Winget. |
 | [github-changelog](./github-changelog/) | Summarize the [GitHub Changelog](https://github.blog/changelog/). |
 | [github-entra-federated-credentials](./github-entra-federated-credentials/) | Sets up Entra ID federated credentials so GitHub Actions can authenticate to Azure using OIDC (workload identity federation) — no client secrets required. |
 | [git-worktree](./git-worktree/) | Safely manage Git worktrees: create, list, move, lock, remove, repair, and prune parallel checkouts. |
